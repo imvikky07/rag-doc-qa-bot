@@ -1,0 +1,12 @@
+# Core RAG pipeline
+pdfplumber==0.11.4
+python-docx==1.1.2
+faiss-cpu==1.9.0
+numpy==1.26.4
+python-dotenv==1.0.1
+
+# Embedding (primary - requires internet to download model on first run)
+sentence-transformers==3.3.1
+
+# Embedding fallback (fully offline, no download needed)
+scikit-learn==1.5.2

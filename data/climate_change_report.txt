@@ -1,0 +1,60 @@
+Climate Change: Causes, Impacts, and Global Response
+
+Executive Summary
+
+This report provides a comprehensive overview of climate change, covering its scientific basis, observed and projected impacts, and the global response to date. The findings are based on the latest assessments from the Intergovernmental Panel on Climate Change (IPCC) and peer-reviewed scientific literature.
+
+Section 1: Scientific Basis of Climate Change
+
+Climate change refers to long-term shifts in global temperatures and weather patterns. While natural factors have always influenced the climate, scientific evidence overwhelmingly shows that human activities have been the dominant cause of climate change since the mid-20th century.
+
+The primary driver is the emission of greenhouse gases (GHGs), particularly carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O). These gases trap heat from the sun in the Earth's atmosphere, a phenomenon known as the greenhouse effect. The atmospheric concentration of CO2 has risen from approximately 280 parts per million (ppm) in pre-industrial times to over 420 ppm today — the highest level in at least 800,000 years.
+
+The main sources of greenhouse gas emissions are:
+- Burning of fossil fuels (coal, oil, and natural gas) for energy and transportation.
+- Deforestation and land-use change.
+- Industrial processes such as cement and steel production.
+- Agriculture, including livestock (methane from ruminants) and rice cultivation.
+- Waste decomposition and landfill gases.
+
+Section 2: Observed Impacts
+
+The Earth's average surface temperature has increased by approximately 1.1 degrees Celsius above pre-industrial levels. This warming has led to a wide range of observed changes:
+
+Melting Ice and Rising Seas: Arctic sea ice extent has declined significantly since satellite observations began in 1979. The Greenland and Antarctic ice sheets are losing mass. Global mean sea level has risen by about 20 centimeters since 1900, with the rate accelerating in recent decades.
+
+Extreme Weather Events: The frequency and intensity of extreme heat events, heavy precipitation, and droughts have increased in many regions. Tropical cyclones are becoming more intense, with higher rainfall rates associated with increased atmospheric moisture.
+
+Ecosystem Changes: Many plant and animal species are shifting their ranges poleward and to higher altitudes. Coral bleaching events are becoming more frequent and severe due to ocean warming and acidification. Some species face extinction if warming continues.
+
+Ocean Impacts: Oceans have absorbed about 30 percent of the CO2 emitted since industrialization, leading to ocean acidification, which threatens shellfish and coral ecosystems. Oceans have also absorbed over 90 percent of the excess heat from greenhouse warming.
+
+Section 3: Projected Future Impacts
+
+Without significant reductions in emissions, global temperatures could rise by 2.5 to 4 degrees Celsius or more above pre-industrial levels by 2100. The impacts at this scale would include:
+
+- Large-scale displacement of coastal populations due to sea level rise.
+- Widespread food and water insecurity in tropical and subtropical regions.
+- Collapse of many coral reef ecosystems worldwide.
+- Increased frequency of devastating wildfires, floods, and storms.
+- Significant economic losses, disproportionately affecting low-income countries.
+
+The IPCC has identified 1.5 degrees Celsius as a critical threshold. Limiting warming to this level would avoid many of the most severe impacts, but requires rapid and deep emissions reductions across all sectors.
+
+Section 4: Mitigation Strategies
+
+Mitigation refers to actions that reduce or prevent greenhouse gas emissions or enhance carbon sinks. Key strategies include:
+
+Energy Transition: Replacing fossil fuels with renewable energy sources such as solar, wind, and hydropower. Improving energy efficiency in buildings, industry, and transportation.
+
+Electrification: Transitioning to electric vehicles, heat pumps, and electric industrial processes powered by clean electricity.
+
+Carbon Capture: Developing technologies to capture CO2 from the atmosphere or from industrial emissions and store it permanently.
+
+Land Use: Protecting and restoring forests, wetlands, and other ecosystems that store carbon. Promoting sustainable agriculture practices.
+
+Section 5: Global Response
+
+The Paris Agreement, adopted in 2015, commits 196 countries to limit global warming to well below 2 degrees Celsius above pre-industrial levels, with efforts to limit it to 1.5 degrees. Countries submit Nationally Determined Contributions (NDCs) outlining their emission reduction targets.
+
+As of 2024, global emissions have not declined at the pace required to meet the 1.5-degree target. Many countries have set net-zero targets for 2050, but current policies remain insufficient to achieve these goals. Increased ambition, financing, and technology transfer to developing nations are urgently needed.

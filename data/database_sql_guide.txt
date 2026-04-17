@@ -1,0 +1,87 @@
+Database Systems and SQL: A Practical Reference
+
+Section 1: Introduction to Databases
+
+A database is an organized collection of structured information or data, typically stored electronically in a computer system. A database is controlled by a Database Management System (DBMS). Together, the data and the DBMS, along with the applications associated with them, are referred to as a database system.
+
+The most common type of database is the relational database, which organizes data into tables with rows and columns. Each table represents an entity type, and each row represents an instance of that entity. Relational databases use Structured Query Language (SQL) for querying and managing data.
+
+Non-relational databases, often called NoSQL databases, store data in formats other than relational tables. Types include document stores (MongoDB), key-value stores (Redis), wide-column stores (Cassandra), and graph databases (Neo4j).
+
+Section 2: Relational Database Concepts
+
+Key concepts in relational databases:
+
+Primary Key: A column or combination of columns that uniquely identifies each row in a table. Primary keys cannot contain NULL values and must be unique across all rows.
+
+Foreign Key: A column that references the primary key of another table, establishing a relationship between the two tables. Foreign keys enforce referential integrity.
+
+Normalization: The process of organizing a database to reduce data redundancy and improve data integrity. The most commonly applied normal forms are First Normal Form (1NF), Second Normal Form (2NF), and Third Normal Form (3NF).
+
+Indexes: Data structures that improve the speed of data retrieval operations. A primary key index is created automatically. Additional indexes can be created on frequently queried columns. Indexes improve read performance but add overhead to write operations.
+
+Transactions: A sequence of operations performed as a single logical unit of work. Transactions have four key properties, known as ACID: Atomicity (all or nothing), Consistency (data remains valid), Isolation (concurrent transactions do not interfere), and Durability (committed transactions persist).
+
+Section 3: SQL Fundamentals
+
+SQL is divided into several sub-languages:
+
+Data Definition Language (DDL): Defines and modifies database structure. Key commands: CREATE, ALTER, DROP, TRUNCATE.
+
+Data Manipulation Language (DML): Manages data within tables. Key commands: SELECT, INSERT, UPDATE, DELETE.
+
+Data Control Language (DCL): Controls access to data. Key commands: GRANT, REVOKE.
+
+Transaction Control Language (TCL): Manages transactions. Key commands: COMMIT, ROLLBACK, SAVEPOINT.
+
+Section 4: SELECT Queries
+
+The SELECT statement is the most frequently used SQL command. Its basic syntax is:
+
+SELECT column1, column2 FROM table_name WHERE condition;
+
+The WHERE clause filters rows based on a condition. Common operators include =, !=, >, <, >=, <=, BETWEEN, IN, LIKE, and IS NULL.
+
+The ORDER BY clause sorts results. ASC (ascending) is the default; DESC sorts in descending order.
+
+The GROUP BY clause groups rows that have the same values into summary rows, typically used with aggregate functions like COUNT, SUM, AVG, MIN, and MAX.
+
+The HAVING clause filters grouped results. Unlike WHERE (which filters rows before grouping), HAVING filters after grouping.
+
+The LIMIT clause restricts the number of rows returned. The OFFSET clause skips a specified number of rows before returning results.
+
+Section 5: Joins
+
+Joins combine rows from two or more tables based on a related column.
+
+INNER JOIN: Returns only rows where there is a match in both tables. This is the most common join type.
+
+LEFT JOIN (LEFT OUTER JOIN): Returns all rows from the left table, and matched rows from the right table. If no match, NULL values are returned for right table columns.
+
+RIGHT JOIN (RIGHT OUTER JOIN): Returns all rows from the right table, and matched rows from the left table.
+
+FULL OUTER JOIN: Returns all rows from both tables, with NULLs where there is no match.
+
+CROSS JOIN: Returns the Cartesian product of both tables, i.e., every row from the first table is combined with every row from the second table.
+
+Self Join: Joins a table with itself. Useful for hierarchical data or comparing rows within the same table.
+
+Section 6: Subqueries and CTEs
+
+A subquery is a query nested inside another query. Subqueries can appear in the SELECT, FROM, WHERE, and HAVING clauses.
+
+A correlated subquery references columns from the outer query. It is evaluated once for each row processed by the outer query, which can impact performance.
+
+Common Table Expressions (CTEs), defined using the WITH keyword, improve readability for complex queries. Recursive CTEs allow hierarchical data traversal, such as organizational charts or bill-of-materials.
+
+Window functions perform calculations across a set of table rows related to the current row. They use the OVER clause. Common window functions include ROW_NUMBER, RANK, DENSE_RANK, LEAD, LAG, SUM, and AVG over a window partition.
+
+Section 7: Database Design Best Practices
+
+Choose appropriate data types for each column to save storage and improve performance. Use NOT NULL constraints where values are always required. Apply CHECK constraints to enforce business rules at the database level.
+
+Avoid SELECT * in production queries; always specify column names explicitly. Use parameterized queries to prevent SQL injection attacks. Monitor slow queries using the database's built-in query analyzer or EXPLAIN plan.
+
+Backup databases regularly and test restore procedures. Use replication for high availability. Implement connection pooling to efficiently manage database connections in application servers.
+
+Popular relational database systems include PostgreSQL, MySQL, SQLite, Oracle Database, and Microsoft SQL Server. PostgreSQL is widely considered the most feature-rich open-source option and is commonly used in production systems.
